@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nile Dev Studio — مواقع وتطبيقات وألعاب وبوتات</title>
+<meta name="description" content="استوديو برمجة: مواقع، تطبيقات، ألعاب 3D، وبوتات تلجرام. كل عمل هنا مفتوح بلينك حقيقي." />
+<meta name="robots" content="noindex" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#f7f3ec;
+    --paper2:#fffdf9;
+    --ink:#11161d;
+    --muted:#5f6a76;
+    --line:#e3dccf;
+    --accent:#b4471a;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:'Cairo','Segoe UI',Tahoma,system-ui,sans-serif;
+    line-height:1.8;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  a{color:inherit;text-decoration:none}
+
+  header{padding:26px 0 0}
+  .brand{display:flex;align-items:center;gap:11px}
+  .mark{width:38px;height:38px;border-radius:11px;background:var(--ink);color:var(--paper2);
+        display:grid;place-items:center;font-weight:900;font-size:17px}
+  .brand b{font-size:16.5px;letter-spacing:.2px}
+  .brand span{display:block;font-size:12.5px;color:var(--muted);font-weight:600;line-height:1.4}
+
+  .hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+  h1{
+    font-size:clamp(30px,6.4vw,58px);line-height:1.22;margin:0 0 16px;
+    font-weight:900;letter-spacing:-.6px;max-width:20ch;
+  }
+  .hero p{margin:0;font-size:clamp(15px,3.6vw,19px);color:var(--muted);max-width:46ch;font-weight:600}
+
+  .work{padding:34px 0 8px}
+  .grid{display:grid;gap:34px;grid-template-columns:1fr}
+  @media(min-width:860px){.grid{grid-template-columns:1fr 1fr;gap:38px 34px}}
+
+  .card{display:flex;flex-direction:column;gap:14px}
+  .shot{
+    display:block;width:100%;aspect-ratio:16/9;object-fit:cover;
+    border-radius:14px;border:1px solid var(--line);background:#e8e2d6;
+  }
+  .card h2{font-size:clamp(19px,3.4vw,24px);margin:0;font-weight:900;letter-spacing:-.2px}
+  .card .one{margin:0;color:var(--muted);font-size:14.8px;font-weight:600}
+  .card .go{
+    margin-top:2px;font-weight:900;font-size:14.5px;color:var(--accent);
+    display:inline-flex;align-items:center;gap:7px;width:max-content;
+    border-bottom:2px solid rgba(180,71,26,.28);padding-bottom:2px;
+  }
+  .card .go:hover{border-bottom-color:var(--accent)}
+  .note{font-size:12px;color:#8a929c;margin:0}
+
+  .bots{padding:40px 0 6px}
+  .bots h2{font-size:13px;letter-spacing:1.5px;color:var(--muted);font-weight:700;margin:0 0 14px}
+  .bots ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .bots li{border-bottom:1px solid var(--line);padding:16px 0;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+  .bots b{font-size:16.5px;font-weight:800}
+  .bots span{color:var(--muted);font-size:14px;font-weight:600}
+  .bots a{margin-inline-start:auto;color:var(--accent);font-weight:900;font-size:14px;white-space:nowrap}
+
+  .contact{margin:52px 0 0;padding:44px 0 46px;border-top:1px solid var(--line)}
+  .contact h2{margin:0 0 12px;font-size:clamp(23px,5vw,36px);font-weight:900;letter-spacing:-.4px}
+  .contact p{margin:0 0 22px;color:var(--muted);font-weight:600;font-size:16px}
+  .cta{
+    display:inline-flex;align-items:center;gap:9px;background:var(--ink);color:var(--paper2);
+    padding:14px 24px;border-radius:12px;font-weight:900;font-size:15px;
+  }
+  .cta:hover{background:#000}
+
+  footer{padding:0 0 40px;color:#8a929c;font-size:12.5px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <div class="mark">N</div>
+      <div><b>Nile Dev Studio</b><span>استوديو برمجة وتصميم</span></div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>بنبني مواقع، تطبيقات، ألعاب، وبوتات.</h1>
+    <p>واللي تحت كله شغال ومفتوح. تدوس على أي واحد وتشوفه بنفسك.</p>
+  </section>
+
+  <main class="work">
+    <div class="grid">
+
+      <article class="card">
+        <img class="shot" src="/img/game.webp" width="1280" height="720" alt="شاشة البداية من لعبة ناب البرية" />
+        <h2>ناب البرية</h2>
+        <p class="one">لعبة صيد ومغامرة ثلاثية الأبعاد في المتصفح، عربي بالكامل.</p>
+        <p class="note">مبنية على Manus.</p>
+        <a class="go" href="https://fangwild-zegyzoxc.manus.game" target="_blank" rel="noopener">افتح اللعبة ↗</a>
+      </article>
+
+      <article class="card">
+        <img class="shot" src="/img/capooria.webp" width="1280" height="720" alt="الصفحة الرئيسية لموقع كابوريا سي فود" loading="lazy" />
+        <h2>كابوريا سي فود</h2>
+        <p class="one">موقع منيو لمطعم سي فود في المنصورة، نموذج تجريبي.</p>
+        <a class="go" href="https://capooria.surge.sh" target="_blank" rel="noopener">افتح الموقع ↗</a>
+      </article>
+
+      <article class="card">
+        <img class="shot" src="/img/bf.webp" width="1280" height="720" alt="واجهة تطبيق بلاك فايترز" loading="lazy" />
+        <h2>بلاك فايترز</h2>
+        <p class="one">منصة تفريغ محاضرات ومذاكرة، ويب وأندرويد.</p>
+        <a class="go" href="https://github.com/Kandil455/black-fighters" target="_blank" rel="noopener">شوف الكود ↗</a>
+      </article>
+
+    </div>
+  </main>
+
+  <section class="bots">
+    <h2>بوتات تلجرام</h2>
+    <ul>
+      <li>
+        <b>بوت المذاكرة</b>
+        <span>تبعتله المحاضرة يرجّعلك ملخص وكويز وبطاقات.</span>
+        <a href="https://github.com/Kandil455/bf-telegram-bot" target="_blank" rel="noopener">الكود ↗</a>
+      </li>
+      <li>
+        <b>بوت توزيع ملفات الدريايف</b>
+        <span>بيتحقق من الطالب ويديله مجلد فرقته على الدريايف.</span>
+        <a href="https://github.com/Kandil455/my-drive-bot" target="_blank" rel="noopener">الكود ↗</a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <h2>عايز حاجة زي دي؟</h2>
+    <p>ابعت رسالة على صفحة الاستوديو وقول لنا محتاج إيه.</p>
+    <a class="cta" href="https://www.instagram.com/nile.dev.studio/" target="_blank" rel="noopener">رسالة على إنستجرام ↗</a>
+  </section>
+
+  <footer>
+    <span>Nile Dev Studio © 2026</span>
+    <span>شغل حقيقي، مش صور</span>
+  </footer>
+
+</div>
+</body>
+</html>
