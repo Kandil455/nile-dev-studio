@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nile Dev Studio</title>
+<meta name="description" content="مواقع، تطبيقات، ألعاب ثلاثية الأبعاد، وبوتات تلجرام. كل عمل هنا مفتوح بلينك حقيقي." />
+<meta name="robots" content="noindex" />
+<meta name="theme-color" content="#05080d" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#05080d;
+    --bg2:#0a1018;
+    --ink:#f3f6fa;
+    --muted:#8e9aa8;
+    --line:rgba(255,255,255,.10);
+    --accent:#ff7a29;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:'Cairo','Segoe UI',Tahoma,system-ui,sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+  .top{position:absolute;inset-block-start:0;inset-inline:0;z-index:5;padding:22px 0}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .brand{font-weight:900;font-size:15px;letter-spacing:.3px}
+  .brand i{color:var(--accent);font-style:normal}
+  .top a.mini{font-size:13px;color:var(--muted);font-weight:700}
+
+  .hero{
+    min-height:82vh;display:flex;flex-direction:column;justify-content:flex-end;
+    padding:120px 0 46px;position:relative;
+    background:
+      radial-gradient(900px 480px at 78% 18%, rgba(255,122,41,.14), transparent 62%),
+      radial-gradient(700px 420px at 12% 78%, rgba(30,90,160,.18), transparent 65%);
+  }
+  .hero h1{
+    margin:0 0 18px;font-size:clamp(34px,9.2vw,76px);line-height:1.12;
+    font-weight:900;letter-spacing:-1.4px;max-width:16ch;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p{margin:0;color:var(--muted);font-size:clamp(14.5px,3.6vw,18px);font-weight:600;max-width:40ch}
+  .hero .cue{margin-top:30px;font-size:12px;color:#5d6875;letter-spacing:2px;font-weight:700}
+
+  .piece{padding:0;margin:0}
+  .frame{
+    width:100%;aspect-ratio:16/10;background:#070b10;overflow:hidden;
+    border-block:1px solid var(--line);
+  }
+  .frame img{width:100%;height:100%;object-fit:contain;display:block}
+  @media(min-width:900px){.frame{aspect-ratio:16/9}}
+
+  .cap{padding:22px 0 40px;border-bottom:1px solid var(--line)}
+  .cap .row{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .cap h2{
+    margin:0;font-size:clamp(24px,5.6vw,40px);font-weight:900;letter-spacing:-.8px;line-height:1.2;
+  }
+  .cap h2 small{display:block;font-size:11.5px;color:var(--accent);letter-spacing:2.4px;font-weight:800;margin-bottom:6px}
+  .cap p{margin:6px 0 0;color:var(--muted);font-size:14.5px;font-weight:600}
+  .cap .go{
+    font-weight:900;font-size:14.5px;color:var(--accent);white-space:nowrap;
+    border-bottom:2px solid rgba(255,122,41,.35);padding-bottom:3px;
+  }
+  .cap .go:hover{border-bottom-color:var(--accent)}
+
+  .bots{padding:56px 0 8px}
+  .bots h2{font-size:11.5px;letter-spacing:2.6px;color:#6d7887;font-weight:800;margin:0 0 16px}
+  .bots ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .bots li{border-bottom:1px solid var(--line);padding:20px 0;display:flex;gap:12px 18px;align-items:baseline;flex-wrap:wrap}
+  .bots b{font-size:17px;font-weight:900}
+  .bots span{color:var(--muted);font-size:14px;font-weight:600}
+  .bots a{margin-inline-start:auto;color:var(--accent);font-weight:900;font-size:13.5px;white-space:nowrap}
+
+  .contact{padding:76px 0 60px;text-align:center;border-top:1px solid var(--line);margin-top:56px}
+  .contact h2{margin:0 0 14px;font-size:clamp(26px,6.4vw,46px);font-weight:900;letter-spacing:-1px;line-height:1.18}
+  .contact a.cta{
+    display:inline-block;margin-top:10px;border:1px solid var(--accent);color:var(--accent);
+    padding:14px 26px;border-radius:999px;font-weight:900;font-size:15px;
+  }
+  .contact a.cta:hover{background:var(--accent);color:#08111a}
+
+  footer{padding:0 0 44px;color:#5d6875;font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <div class="brand">NILE <i>DEV</i> STUDIO</div>
+    <a class="mini" href="https://www.instagram.com/nile.dev.studio/" target="_blank" rel="noopener">إنستجرام</a>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>بنبني <em>مواقع</em> وتطبيقات وألعاب وبوتات.</h1>
+    <p>كل عمل تحت مفتوح: تدوس وتشوفه شغال.</p>
+    <div class="cue">انزل ↓</div>
+  </div>
+</section>
+
+<article class="piece">
+  <div class="frame"><img src="/img/game.webp" width="1280" height="720" alt="شاشة البداية من لعبة ناب البرية" /></div>
+  <div class="wrap cap">
+    <div class="row">
+      <div>
+        <h2><small>01 — لعبة</small>ناب البرية</h2>
+        <p>لعبة صيد ومغامرة 3D في المتصفح، عربي بالكامل. مبنية على Manus.</p>
+      </div>
+      <a class="go" href="https://fangwild-zegyzoxc.manus.game" target="_blank" rel="noopener">افتح اللعبة ↗</a>
+    </div>
+  </div>
+</article>
+
+<article class="piece">
+  <div class="frame"><img src="/img/capooria.webp" width="1280" height="720" alt="الصفحة الرئيسية لموقع كابوريا سي فود" loading="lazy" /></div>
+  <div class="wrap cap">
+    <div class="row">
+      <div>
+        <h2><small>02 — موقع</small>كابوريا سي فود</h2>
+        <p>موقع منيو لمطعم سي فود في المنصورة، نموذج تجريبي.</p>
+      </div>
+      <a class="go" href="https://capooria.surge.sh" target="_blank" rel="noopener">افتح الموقع ↗</a>
+    </div>
+  </div>
+</article>
+
+<article class="piece">
+  <div class="frame"><img src="/img/bf.webp" width="1280" height="720" alt="واجهة تطبيق بلاك فايترز" loading="lazy" /></div>
+  <div class="wrap cap">
+    <div class="row">
+      <div>
+        <h2><small>03 — تطبيق</small>بلاك فايترز</h2>
+        <p>منصة تفريغ محاضرات ومذاكرة، ويب وأندرويد.</p>
+      </div>
+      <a class="go" href="https://github.com/Kandil455/black-fighters" target="_blank" rel="noopener">شوف الكود ↗</a>
+    </div>
+  </div>
+</article>
+
+<section class="bots">
+  <div class="wrap">
+    <h2>بوتات تلجرام</h2>
+    <ul>
+      <li>
+        <b>بوت المذاكرة</b>
+        <span>ملخص وكويز من أي محاضرة.</span>
+        <a href="https://github.com/Kandil455/bf-telegram-bot" target="_blank" rel="noopener">الكود ↗</a>
+      </li>
+      <li>
+        <b>بوت توزيع ملفات الدريايف</b>
+        <span>كل طالب ياخد مجلد فرقته بعد التحقق.</span>
+        <a href="https://github.com/Kandil455/my-drive-bot" target="_blank" rel="noopener">الكود ↗</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <h2>عندك فكرة؟ خلينا نبنيها.</h2>
+    <a class="cta" href="https://www.instagram.com/nile.dev.studio/" target="_blank" rel="noopener">رسالة على إنستجرام ↗</a>
+  </div>
+</section>
+
+<footer class="wrap">
+  <span>Nile Dev Studio © 2026</span>
+  <span>شغل حقيقي، مش صور</span>
+</footer>
+
+</body>
+</html>
