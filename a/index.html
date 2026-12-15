@@ -42,16 +42,17 @@
   }
   .hero p{margin:0;font-size:clamp(15px,3.6vw,19px);color:var(--muted);max-width:46ch;font-weight:600}
 
-  .work{padding:34px 0 8px}
-  .grid{display:grid;gap:34px;grid-template-columns:1fr}
-  @media(min-width:860px){.grid{grid-template-columns:1fr 1fr;gap:38px 34px}}
+  .work{padding:48px 0 14px}
+  .grid{display:grid;gap:58px;grid-template-columns:1fr}
+  @media(min-width:860px){.grid{gap:78px}}
 
-  .card{display:flex;flex-direction:column;gap:14px}
+  .card{display:flex;flex-direction:column;gap:18px}
+  .cap{display:flex;align-items:flex-end;justify-content:space-between;gap:14px 26px;flex-wrap:wrap}
   .shot{
     display:block;width:100%;height:auto;
     border-radius:14px;border:1px solid var(--line);background:#e8e2d6;
   }
-  .card h2{font-size:clamp(19px,3.4vw,24px);margin:0;font-weight:900;letter-spacing:-.2px}
+  .card h2{font-size:clamp(22px,4.2vw,31px);margin:0;font-weight:900;letter-spacing:-.2px}
   .card .one{margin:0;color:var(--muted);font-size:14.8px;font-weight:600}
   .card .go{
     margin-top:2px;font-weight:900;font-size:14.5px;color:var(--accent);
@@ -102,42 +103,29 @@
 
       <article class="card">
         <img class="shot" src="/img/game.webp" width="1280" height="720" alt="شاشة البداية من لعبة ناب البرية" />
-        <h2>ناب البرية</h2>
-        <p class="one">لعبة صيد ومغامرة ثلاثية الأبعاد في المتصفح، عربي بالكامل.</p>
-        <p class="note">مبنية على Manus.</p>
-        <a class="go" href="https://fangwild-zegyzoxc.manus.game" target="_blank" rel="noopener">افتح اللعبة ↗</a>
+        <div class="cap">
+          <div>
+            <h2>ناب البرية</h2>
+            <p class="one">لعبة صيد ومغامرة ثلاثية الأبعاد في المتصفح، عربي بالكامل.</p>
+            <p class="note">مبنية على Manus.</p>
+          </div>
+          <a class="go" href="https://fangwild-zegyzoxc.manus.game" target="_blank" rel="noopener">افتح اللعبة ↗</a>
+        </div>
       </article>
 
       <article class="card">
         <img class="shot" src="/img/capooria.webp" width="1280" height="720" alt="الصفحة الرئيسية لموقع كابوريا سي فود" loading="lazy" />
-        <h2>كابوريا سي فود</h2>
-        <p class="one">موقع منيو لمطعم سي فود في المنصورة، نموذج تجريبي.</p>
-        <a class="go" href="https://capooria.surge.sh" target="_blank" rel="noopener">افتح الموقع ↗</a>
+        <div class="cap">
+          <div>
+            <h2>كابوريا سي فود</h2>
+            <p class="one">موقع منيو لمطعم سي فود في المنصورة، نموذج تجريبي.</p>
+          </div>
+          <a class="go" href="https://capooria.surge.sh" target="_blank" rel="noopener">افتح الموقع ↗</a>
+        </div>
       </article>
 
     </div>
   </main>
-
-  <section class="bots">
-    <h2>أعمال تانية</h2>
-    <ul>
-      <li>
-        <b>بلاك فايترز</b>
-        <span>منصة تفريغ محاضرات ومذاكرة، ويب وأندرويد.</span>
-        <a href="https://github.com/Kandil455/black-fighters" target="_blank" rel="noopener">الكود ↗</a>
-      </li>
-      <li>
-        <b>بوت المذاكرة</b>
-        <span>تبعتله المحاضرة يرجّعلك ملخص وكويز وبطاقات.</span>
-        <a href="https://github.com/Kandil455/bf-telegram-bot" target="_blank" rel="noopener">الكود ↗</a>
-      </li>
-      <li>
-        <b>بوت توزيع ملفات الدريايف</b>
-        <span>بيتحقق من الطالب ويديله مجلد فرقته على الدريايف.</span>
-        <a href="https://github.com/Kandil455/my-drive-bot" target="_blank" rel="noopener">الكود ↗</a>
-      </li>
-    </ul>
-  </section>
 
   <section class="contact">
     <h2>عايز حاجة زي دي؟</h2>
